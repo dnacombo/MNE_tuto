@@ -1,3 +1,3 @@
 [submodule "mne_practical_CogSci"]
 	path = mne_practical_CogSci
-	url = ./mne_practical_CogSci
+	url = git@github.com:dnacombo/mne_pratical_meeg.git
